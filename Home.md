@@ -25,3 +25,8 @@ Once you have feather built you can check out the examples in the `example` dire
 These examples explain how to use Feather to make a game
 
 Currently there are 2 examples namely game and mouse_game.
+
+## Contributors!
+These are the awesome people who made Feather!
+* Adamek-K
+* BoogeyMan 
