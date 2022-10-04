@@ -4,12 +4,13 @@
 Feather aims to be _a simple, lightweight, open-source C++ game engine_
 
 ## Getting Started
+**Prerequisites:**\
+Git\
+Python
 
-To get started clone Feather by running `git clone --recursive https://github.com/Adamek-K/feather-engine.git`\
-_Note: You need git installed, confirm by running `git --version`_
+To get started clone Feather by running `git clone --recursive https://github.com/Adamek-K/feather-engine.git`
 
-Currently feather uses SCons as its build system, to get SCcons run `python -m pip install scons`\
-_Note: You need Python installed, confirm by running `python --version`_
+Currently feather uses SCons as its build system, to get SCons run `python -m pip install scons`
 
 Confirm it is installed by running `scons --version`
 
@@ -22,7 +23,7 @@ If you get a blue window then great! You have successfully built feather!
 
 ## Examples
 Once you have feather built you can check out the examples in the `example` directory.\
-These examples explain how to use Feather to make a game
+These examples explain how to use Feather to make games.
 
 Currently there are 2 examples namely game and mouse_game.
 
