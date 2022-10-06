@@ -29,5 +29,6 @@ Currently there are 2 examples namely game and mouse_game.
 
 ## Contributors!
 These are the awesome people who made Feather!
-* Adamek-K
+* Adamek-K (aka IAMACAR)
 * BoogeyMan 
+* drakemj
